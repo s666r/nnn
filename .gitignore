@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+data/
+logs/
+*.log
+.yahoo_ck_cache.json
+*.db
+*.sqlite*
+.pytest_cache/
